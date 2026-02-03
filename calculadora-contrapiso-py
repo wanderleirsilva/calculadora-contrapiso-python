@@ -1,0 +1,19 @@
+print(".....CONSIDERAR 4 PÁS CHEIA PARA CADA LATA DE 18L.....")
+areia = float(input('Digite a quantidade de LATAS (18L) de areia para o traço escolhido: '))
+pedra = float(input('digite a quantidade de LATAS (18L) de pedra para o traço escolhido: '))
+cimento = int(input('Digite quantos saco de cimento para o traço escolhido: '))
+largura = float(input('digite a Largura da area: '))
+comprimento = float(input('Digite o comprimento da area: '))
+espessura = float(input('Digite o espessura da area (0.03 ou 0.05cm?): '))
+
+area = largura * comprimento
+vol = largura * comprimento * espessura
+cubagem = (areia * 18 + pedra * 18 ) /1000
+total = cubagem + 0.036
+totalcimento = vol / total
+cubagemareia = totalcimento * (areia * 18 / 1000)
+cubagempedra = totalcimento * (pedra * 18 / 1000)
+print(f'Esse traço {cimento}/{areia:.0f}/{pedra:.0f} irá cobrir {total:.2f}m³')
+print(f'A area total será {area}m², e o volume total será {vol}m³.')
+print(f'Voce precisará de {vol / total:.2f} + 10% = {totalcimento * 1.10:.2f} sacos de cimento.')
+print(f'Voce precisará de {cubagemareia:.2f}m³ + 10% = {cubagemareia * 1.10:.2f}m³ de areia e {cubagempedra:.2f}m³ + 10% = {cubagempedra * 1.10:.2f}m³ de pedra.')
