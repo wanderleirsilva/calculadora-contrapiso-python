@@ -8,4 +8,4 @@ Durante o desenvolvimento deste projeto, foi possível aprimorar meus conhecimen
 
 A execução do programa é simples e intuitiva: ao iniciar, o usuário recebe a orientação de que cada unidade de traço equivale a 4 pás cheias, facilitando a entrada correta dos dados.
 
-Conforme eu avançar nos estudos e na programação, pretendo desenvolver versões mais completas e otimizadas deste projeto.
+Conforme eu avançar nos estudos e na programação, pretendo desenvolver versões mais completas e otimizadas deste projeto!
